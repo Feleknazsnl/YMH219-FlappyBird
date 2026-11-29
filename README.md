@@ -31,10 +31,10 @@ YMH219 Nesne Tabanlı Programlama dersi kapsamında geliştirilmiş, C# ve Windo
 ## Ekran Görüntüleri
 
 ### Oyun Esnasında
-![Oyun Esnasında](Oyun%20Esnas%C4%B1nda.png)
+![Oyun Esnasında](YMH219-FloppyBird/Oyun%20Esnas%C4%B1nda.png)
 
 ### Oyun Sonunda
-![Oyun Sonunda](Oyun%20Sonunda.png)
+![Oyun Sonunda](YMH219-FloppyBird/Oyun%20Sonunda.png)
 
 ## Doğrulama ve Sınırlamalar
 
